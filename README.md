@@ -4,6 +4,8 @@ Athar is an accessibility platform for Egypt. It maps places by how usable they 
 
 The project was built as a graduation project for the Business Information Systems (BIS) program and was graded A+.
 
+**[Read the team's full graduation project report (PDF)](./Athar%20-%20Graduation%20Project%20Report.pdf)**: the feasibility study, requirements, system design and diagrams, written by the team.
+
 ## The problem
 
 Most maps tell you that a place exists. They do not tell you whether it has a step at the door, a lift to the second floor, a usable toilet, or space to turn a wheelchair. For a person with a disability that missing information is the difference between going out and staying home.
